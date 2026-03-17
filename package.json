@@ -1,0 +1,9 @@
+{
+  "name": "twenty-crm-wrapper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node start.sh"
+  },
+  "description": "Twenty CRM wrapper — heavy init (yarn + nx build happens at deploy time)"
+}

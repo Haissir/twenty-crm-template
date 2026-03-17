@@ -1,0 +1,5 @@
+node_modules/
+.twenty-src/
+.local-storage/
+.env
+packages/
